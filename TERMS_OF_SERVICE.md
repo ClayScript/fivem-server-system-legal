@@ -22,5 +22,5 @@ Diese Nutzungsbedingungen können bei Bedarf – insbesondere bei Erweiterung de
 
 ## 6. Kontakt
 Bei Fragen zu diesen Nutzungsbedingungen wende dich an:
-* **E-Mail:** `[deine-kontakt-email@example.de]`
-* **Discord:** `[dein-discord-handle]`
+* **E-Mail:** `clayscripts@gmail.com`
+* **Discord:** `clayhd_live`
